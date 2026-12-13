@@ -233,6 +233,37 @@ main {
   color: var(--text-soft);
 }
 
+.contact-meta {
+  margin-bottom: 10px;
+}
+
+.contact-item {
+  font-size: 14px;
+  margin-top: 6px;
+  word-break: break-word;
+}
+
+.contact-link {
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(197, 160, 89, 0.7);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.contact-link:hover {
+  color: var(--gold);
+  border-bottom-color: var(--blue);
+}
+
+.hero .error-code {
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
 .footer {
   margin-top: 64px;
   padding: 24px 0;
