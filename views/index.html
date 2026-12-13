@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tazatil - Main page</title>
-  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/public/style.css">
 </head>
 <body>
   <header class="header">
     <div class="container header-inner">
-      <a href="/views/index.html" class="logo">Tazatil</a>
+      <a href="/" class="logo">Tazatil</a>
       <input type="checkbox" id="menu-toggle" class="menu-toggle">
       <label for="menu-toggle" class="menu-button" aria-label="Menu">
         <span></span>
@@ -19,16 +19,22 @@
       <nav class="nav">
         <a href="/" class="active">Main</a>
         <a href="/about">About</a>
-        <a href="/сontact">Contact</a>
+        <a href="/contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <h1>Tazatil</h1>
-      <p class="lead">A platform for self-study of the Kazakh language</p>
-      <p>Learn words, review material, and track your progress at a comfortable pace and at any time.</p>
+      <figure class="hero-media">
+        <img src="/public/images/batyr.jpg" alt="A batyr on horseback in the Kazakh steppe" width="1493" height="640">
+      </figure>
+      <div class="hero-body">
+        <h1>Tazatil</h1>
+        <p class="lead">A platform for self-study of the Kazakh language</p>
+        <p>Learn words, review material, and track your progress at a comfortable pace and at any time.</p>
+        <a href="/about" class="btn">About the project</a>
+      </div>
     </section>
 
     <section class="section">
