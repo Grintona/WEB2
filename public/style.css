@@ -18,7 +18,7 @@ body {
   font-size: 16px;
   line-height: 1.65;
   color: var(--text);
-  background: var(--bg) url("/public/images/pattern.svg") repeat;
+  background: var(--bg) url("/images/pattern.svg") repeat;
   background-size: 200px 200px;
   min-height: 100vh;
   display: flex;
@@ -37,7 +37,7 @@ main {
 }
 
 .header {
-  background: var(--bg) url("/public/images/nav-ornament.svg") repeat-x center / auto 100%;
+  background: var(--bg) url("/images/nav-ornament.svg") repeat-x center / auto 100%;
   border-bottom: 2px solid var(--gold);
   position: sticky;
   top: 0;
@@ -272,6 +272,105 @@ main {
   color: var(--surface);
   text-align: center;
   font-size: 14px;
+}
+.contact-form,
+.search-form {
+  max-width: 720px;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid rgba(197, 160, 89, 0.55);
+  border-radius: 10px;
+}
+
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  font: inherit;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(27, 59, 111, 0.2);
+}
+
+.form-textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.search-form .form-input {
+  flex: 1;
+  width: auto;
+  min-width: 200px;
+}
+
+.search-form .btn,
+.contact-form .btn {
+  margin-top: 0;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-examples {
+  margin-top: 16px;
+  color: var(--text-soft);
+}
+
+.search-examples a {
+  margin-left: 14px;
+}
+
+.message {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  border: 1px solid;
+  border-left-width: 5px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.message-success {
+  color: #14532D;
+  background: #E7F3EC;
+  border-color: #2F7D55;
+}
+
+.message-error {
+  color: #7F1D1D;
+  background: #F8E8E8;
+  border-color: #B04545;
+}
+
+.query {
+  font-weight: 700;
+  word-break: break-word;
 }
 
 @media (max-width: 640px) {
