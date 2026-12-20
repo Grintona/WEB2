@@ -368,6 +368,34 @@ main {
   border-color: #B04545;
 }
 
+.contact-form .btn-submit {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.status-box {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  border: 1px solid;
+  border-left-width: 5px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.status-success {
+  color: #14532D;
+  background: #E7F3EC;
+  border-color: #2F7D55;
+}
+
+.status-error {
+  color: #7F1D1D;
+  background: #F8E8E8;
+  border-color: #B04545;
+}
+
 .query {
   font-weight: 700;
   word-break: break-word;

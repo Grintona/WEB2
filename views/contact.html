@@ -70,6 +70,25 @@
     </section>
 
     <section class="section">
+      <h2>Send a Message</h2>
+      <form class="contact-form" action="/contact" method="POST">
+        <div class="form-group">
+          <label class="form-label" for="name">Name</label>
+          <input class="form-input" type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">Email</label>
+          <input class="form-input" type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message">Message</label>
+          <textarea class="form-textarea" id="message" name="message" required></textarea>
+        </div>
+        <button class="btn btn-submit" type="submit">Send</button>
+      </form>
+    </section>
+
+    <section class="section">
       <h2>Repository</h2>
       <p>
         Project source code on GitHub:

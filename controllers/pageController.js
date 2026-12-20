@@ -7,8 +7,5 @@ function getHome(req, res) {
 function getAbout(req, res) {
   res.sendFile(path.join(__dirname, '..', 'views', 'about.html'));
 }
-function getContact(req, res) {
-  res.sendFile(path.join(__dirname, '..', 'views', 'contact.html'));
-}
 
-module.exports = { getHome, getAbout, getContact };
+module.exports = { getHome, getAbout };
