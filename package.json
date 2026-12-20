@@ -1,9 +1,12 @@
 {
   "name": "web2-project",
   "version": "1.0.0",
-  "description": "Server-side programming assignment with built-in Node.js modules",
-  "main": "server.js",
+  "description": "Web application architecture with Express.js",
+  "main": "app.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
   }
 }

@@ -1,0 +1,11 @@
+const path = require('path');
+
+function getHome(req, res) {
+  res.sendFile(path.join(__dirname, '..', 'views', 'index.html'));
+}
+
+function getAbout(req, res) {
+  res.sendFile(path.join(__dirname, '..', 'views', 'about.html'));
+}
+
+module.exports = { getHome, getAbout };
