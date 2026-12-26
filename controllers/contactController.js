@@ -61,7 +61,6 @@ async function postContact(req, res) {
   const email = typeof req.body.email === 'string' ? req.body.email.trim() : '';
   const message = typeof req.body.message === 'string' ? req.body.message.trim() : '';
 
-  // Server-side validation: HTML `required` can be bypassed (e.g. via Postman/curl).
   if (!name || !email || !message) {
     const content = `    <section class="hero">
       <div class="hero-body">
