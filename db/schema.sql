@@ -1,8 +1,11 @@
 CREATE TABLE IF NOT EXISTS topics (
   id SERIAL PRIMARY KEY,
   name VARCHAR(100) NOT NULL UNIQUE,
-  description TEXT NOT NULL DEFAULT ''
+  description TEXT NOT NULL DEFAULT '',
+  level VARCHAR(20) NOT NULL DEFAULT 'A1'
 );
+
+ALTER TABLE topics ADD COLUMN IF NOT EXISTS level VARCHAR(20) NOT NULL DEFAULT 'A1';
 
 CREATE TABLE IF NOT EXISTS words (
   id SERIAL PRIMARY KEY,
@@ -13,12 +16,12 @@ CREATE TABLE IF NOT EXISTS words (
   created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
-INSERT INTO topics (name, description)
+INSERT INTO topics (name, description, level)
 VALUES
-  ('Greetings', 'Common greetings and polite expressions'),
-  ('Family', 'Words for family members and relatives'),
-  ('Food & Drinks', 'Everyday meals, ingredients, and beverages'),
-  ('Travel', 'Useful vocabulary for trips and navigation')
+  ('Greetings', 'Common greetings and polite expressions', 'A1'),
+  ('Family', 'Words for family members and relatives', 'A1'),
+  ('Food & Drinks', 'Everyday meals, ingredients, and beverages', 'A1'),
+  ('Travel', 'Useful vocabulary for trips and navigation', 'A2')
 ON CONFLICT (name) DO NOTHING;
 
 INSERT INTO words (kazakh, translation, example, topic_id)
